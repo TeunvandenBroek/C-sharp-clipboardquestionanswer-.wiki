@@ -1,4 +1,4 @@
-### A Clipboard Assistant in C#
+## A Clipboard Assistant in C#
 
 The Clipboard Assisent is designed to give a reponse in a Windows Notification from the selected input. 
 Since the first version of the project, the project is expanded with mulitple functions to 
